@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Pik Pok — Short Videos App</title>
+    <meta name="description" content="Pik Pok Short Videos App" />
+    <meta name="theme-color" content="#07060A" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Pik Pok" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512x512.png" />
+    <meta property="og:title" content="Pik Pok — Short Videos App" />
+    <meta property="og:description" content="Pik Pok Short Videos App" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#07060A] text-white antialiased selection:bg-pink-500/30 selection:text-white">
+    <div id="root">
+      <div style="position:fixed;inset:0;background:#07060A;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:48px 0 44px;font-family:'Outfit',system-ui,sans-serif;">
+        <div style="height:40px;"></div>
+        <div style="width:80px;height:80px;border-radius:24px;background:linear-gradient(135deg,#9333EA,#C026D3,#EC4899);padding:3px;display:flex;align-items:center;justify-content:center;box-shadow:0 16px 36px rgba(236,72,153,0.35);">
+          <div style="width:100%;height:100%;border-radius:21px;background:#09080E;display:flex;align-items:center;justify-content:center;">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" aria-hidden="true">
+              <path d="M8 5.25C8 4.4 8.95 3.9 9.65 4.38L18.4 10.38C19.02 10.8 19.02 11.7 18.4 12.12L9.65 18.12C8.95 18.6 8 18.1 8 17.25V5.25Z" fill="#EC4899"/>
+            </svg>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:2px;">
+          <span style="font-size:11px;font-weight:500;color:#71717a;">from</span>
+          <span style="font-size:20px;font-weight:800;letter-spacing:-0.025em;color:#f472b6;">PikPok</span>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
